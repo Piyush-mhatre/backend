@@ -14,6 +14,7 @@ requests==2.32.3
 # costs disk/build time, not runtime RAM, while FORECAST_ENGINE=trend
 # (the default) is active.
 prophet==1.4.0
+cmdstanpy<2
 
 # --- news sentiment feature ---
 # NOTE: torch is intentionally NOT listed here anymore. Inference now
